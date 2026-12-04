@@ -18,7 +18,7 @@ THUMBS = ASSETS / "thumbs"
 CSS = """
 <style>
 :root { --fv-accent:#4F46E5; --fv-accent-2:#0EA5E9; --fv-radius:14px; }
-.block-container { padding-top: 1.4rem; max-width: 1480px; }
+.block-container { padding-top: 5.5rem; max-width: 1480px; }
 h1, h2, h3 { letter-spacing: -0.02em; }
 .fv-hero { border-radius: 20px; padding: 2.2rem 2.4rem; color: #fff;
   background: radial-gradient(1200px 400px at 10% -20%, rgba(255,255,255,.18), transparent),
