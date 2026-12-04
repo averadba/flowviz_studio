@@ -26,3 +26,28 @@ with st.sidebar:
     st.caption(f"Identity source: {ident.source}")
 
 page.run()
+
+# ------------------------------------------------------------------ footer (all pages)
+AUTHOR, EMAIL = "A. Vera", "alexisvera@gmail.com"
+st.divider()
+with st.container(horizontal=True, vertical_alignment="center"):
+    st.caption(f"FlowViz Studio · © 2026 {AUTHOR} · Contact: [{EMAIL}](mailto:{EMAIL})")
+    with st.popover("Legal", icon=":material/gavel:", type="tertiary"):
+        st.markdown(f"""
+**Terms of use.** FlowViz Studio is provided "as is", without warranty of any kind, express or implied,
+including fitness for a particular purpose. The author is not liable for any damages arising from its use
+or from decisions made with charts it produces. You are responsible for having the right to use, upload
+and share any data you work with.
+
+**Privacy.** Uploaded and entered data is processed in your session and is not sent to third-party
+services. In Snowflake, projects are stored in your organization's account and are visible only to you.
+On the public demo, projects last only for your browser session.
+
+**Sample data** is synthetic and does not describe real people, companies or events.
+
+**Third-party components.** Streamlit, Plotly, Apache ECharts, NetworkX, pandas, NumPy and SciPy are
+used under their open-source licenses. Map data: Natural Earth (public domain).
+Snowflake and Streamlit are trademarks of Snowflake Inc.; this app is not affiliated with or endorsed by Snowflake.
+
+**Contact:** {AUTHOR} — [{EMAIL}](mailto:{EMAIL})
+""")

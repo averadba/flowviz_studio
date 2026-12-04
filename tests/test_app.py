@@ -112,5 +112,8 @@ def test_save_and_reopen_project():
 def test_gallery_search_filters():
     at = app("gallery").run()
     at.text_input(key="gal_q").set_value("sunburst").run()
-    names = [m.value for m in at.markdown if m.value.startswith("**")]
+    from flowviz import registry
+
+    chart_names = {f"**{c.name}**" for c in registry.all_charts()}
+    names = [m.value for m in at.markdown if m.value in chart_names]
     assert names == ["**Sunburst Chart**"]
