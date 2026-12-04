@@ -5,9 +5,9 @@ import streamlit as st
 from flowviz import data_io, export as X, registry, samples, snowsource, state, ui
 from flowviz.engine import ChartConfig
 from flowviz.persistence import StoreError
-from flowviz.stores import get_store
+from flowviz.stores import get_store, public_host
 
-ui.page_header("My projects", "Saved visualizations are private to your Snowflake user.")
+ui.page_header("My projects", "Saved visualizations for this browser session." if public_host() else "Saved visualizations are private to your user.")
 store, msg = get_store()
 if store is None:
     st.error(msg, icon=":material/lock:")
