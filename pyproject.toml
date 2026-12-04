@@ -1,0 +1,23 @@
+[project]
+name = "flowviz-studio"
+version = "1.0.0"
+description = "FlowViz Studio — no-code flow, network and hierarchy visualization for Snowflake"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit[snowflake]==1.68.0",
+    "snowflake-connector-python>=3.3.0",
+    "plotly==5.24.1",
+    "kaleido==0.2.1",
+    "networkx>=3.2",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "pyarrow>=14",
+    "openpyxl>=3.1",
+    "scipy>=1.11",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

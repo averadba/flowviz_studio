@@ -1,0 +1,44 @@
+[theme]
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "10px"
+buttonRadius = "8px"
+font = "Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
+baseFontSize = 14
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+headingFontSizes = ["30px", "24px", "20px", "17px", "15px", "14px"]
+
+[theme.light]
+primaryColor = "#4F46E5"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8FAFC"
+textColor = "#0F172A"
+borderColor = "#E2E8F0"
+linkColor = "#4F46E5"
+grayColor = "#64748B"
+blueColor = "#0EA5E9"
+violetColor = "#6366F1"
+chartCategoricalColors = ["#4F46E5", "#0EA5E9", "#10B981", "#F59E0B", "#EF4444", "#8B5CF6", "#14B8A6", "#F97316"]
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#F1F5F9"
+
+[theme.dark]
+primaryColor = "#818CF8"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#111827"
+textColor = "#E2E8F0"
+borderColor = "#1E293B"
+linkColor = "#A5B4FC"
+grayColor = "#94A3B8"
+blueColor = "#38BDF8"
+violetColor = "#A78BFA"
+chartCategoricalColors = ["#818CF8", "#22D3EE", "#34D399", "#FBBF24", "#F87171", "#C084FC", "#2DD4BF", "#FB923C"]
+dataframeBorderColor = "#1E293B"
+dataframeHeaderBackgroundColor = "#111827"
+
+[server]
+maxUploadSize = 50
+runOnSave = false
+
+[client]
+toolbarMode = "minimal"

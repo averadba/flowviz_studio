@@ -1,0 +1,19 @@
+definition_version: 2
+entities:
+  flowviz_studio:
+    type: streamlit
+    identifier:
+      name: FLOWVIZ_STUDIO
+      database: FLOWVIZ_DB
+      schema: APP
+    title: FlowViz Studio
+    query_warehouse: FLOWVIZ_WH
+    runtime_name: SYSTEM$ST_CONTAINER_RUNTIME_PY3_11
+    compute_pool: SYSTEM_COMPUTE_POOL_CPU
+    main_file: streamlit_app.py
+    artifacts:
+      - streamlit_app.py
+      - pyproject.toml
+      - .streamlit/config.toml
+      - app_pages/
+      - flowviz/
